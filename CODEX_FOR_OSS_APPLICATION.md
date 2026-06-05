@@ -5,7 +5,7 @@ is public.
 
 ## Repository URL
 
-`https://github.com/YOUR_GITHUB_USERNAME/clinical-record-assistant`
+`https://github.com/jinwu2019/clinical-record-assistant`
 
 ## Maintainer Role
 
