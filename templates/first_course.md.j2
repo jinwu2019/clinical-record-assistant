@@ -1,0 +1,35 @@
+首次住院病程记录
+
+记录日期：{{ record_date }}
+
+一、病例特点
+{% for item in case_features %}
+{{ loop.index }}. {{ item }}
+{% endfor %}
+
+二、中医辨病辨证依据
+{{ tcm_reasoning }}
+{{ formula_text }}
+
+三、西医诊断依据
+{% for item in western_evidence %}
+{{ item }}
+{% endfor %}
+
+四、中医鉴别诊断
+{% for item in tcm_differentials %}
+{{ loop.index }}. {{ item }}
+{% endfor %}
+
+五、西医鉴别诊断
+{% for item in western_differentials %}
+{{ loop.index }}. {{ item }}
+{% endfor %}
+
+六、中西医诊断
+{{ diagnoses_text }}
+
+七、诊疗计划
+{% for item in treatment_plan %}
+{{ loop.index }}. {{ item }}
+{% endfor %}

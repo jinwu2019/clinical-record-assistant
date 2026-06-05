@@ -1,0 +1,41 @@
+首次主治医师查房记录
+
+记录日期：{{ record_date }}
+
+今主治医师查房，听取病史汇报并查阅相关检查后指出：患者目前资料如下。
+
+一、病情摘要/病例特点
+{% for item in case_features[:4] %}
+{{ loop.index }}. {{ item }}
+{% endfor %}
+
+二、补充病史和体征
+{{ ctx.history.present_illness or ctx.history.raw_text or "待补充" }}
+查体：{{ ctx.exam.physical_exam or ctx.daily_status.physical_exam_today or "待补充" }}
+
+三、重要辅助检查
+{{ lab_summary }}
+{% if lab_trend_summary %}{{ lab_trend_summary }}{% endif %}
+
+四、中医辨病辨证依据
+{{ tcm_reasoning }}
+{{ formula_text }}
+
+五、西医诊断依据
+{% for item in western_evidence %}
+{{ item }}
+{% endfor %}
+
+六、鉴别诊断
+中医方面：{% for item in tcm_differentials %}{{ item }}{% if not loop.last %}；{% endif %}{% endfor %}
+西医方面：{% for item in western_differentials %}{{ item }}{% if not loop.last %}；{% endif %}{% endfor %}
+
+七、主治医师查房意见
+主治医师认为：目前诊断结合病史、体征及辅助检查资料基本考虑上述诊断，仍需继续完善相关检查并动态评估病情变化。
+
+八、诊疗计划调整
+{{ order_summary }}
+中医治疗方面，{{ formula_text }}
+
+九、注意事项
+后续需注意感染、出血、梗阻、营养状态下降及电解质紊乱等风险，密切观察症状、体征及复查指标。

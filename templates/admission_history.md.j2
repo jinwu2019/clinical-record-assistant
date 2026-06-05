@@ -1,0 +1,35 @@
+入院病史
+
+患者基本信息：{{ basic_line }}
+
+主诉：{{ ctx.history.chief_complaint or "待补充" }}
+
+现病史：{{ ctx.history.present_illness or ctx.history.raw_text or "待补充" }}
+
+既往史：{{ ctx.history.past_history or "未详" }}
+
+个人史：{{ ctx.history.personal_history or "未详" }}
+
+婚育史/月经史：{{ ctx.history.marriage_history or "未详" }}
+
+家族史：{{ ctx.history.family_history or "未详" }}
+
+过敏史：{{ ctx.history.allergy_history or "未详" }}
+
+手术史：{{ ctx.history.operation_history or "未详" }}
+
+输血史：{{ ctx.history.transfusion_history or "未详" }}
+
+传染病史：{{ ctx.history.infectious_history or "未详" }}
+
+中医望闻问切：{{ tcm_observation_text }}
+
+体格检查：{{ ctx.exam.physical_exam or "待补充" }}
+
+专科检查：{{ ctx.exam.special_exam or "待补充" }}
+
+辅助检查：{{ ctx.exam.auxiliary_exam_raw or "待补充" }}{% if lab_summary %}{{ "\n" }}检验分析：{{ lab_summary }}{% endif %}
+
+入院诊断：{{ diagnoses_text }}
+
+治疗经过：{{ ctx.treatment.western_treatment or order_summary or "待补充" }}

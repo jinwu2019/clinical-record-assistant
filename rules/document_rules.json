@@ -1,0 +1,10 @@
+{
+  "_note": "Document kind registry.",
+  "documents": [
+    {"key": "admission_history", "title": "入院病史"},
+    {"key": "first_course", "title": "首次住院病程记录"},
+    {"key": "first_attending_round", "title": "首次主治医师查房记录"},
+    {"key": "first_chief_round", "title": "首次主任医师查房记录"},
+    {"key": "routine_attending_round", "title": "常规主治医师查房记录"}
+  ]
+}

@@ -1,0 +1,21 @@
+常规主治医师查房记录
+
+记录日期：{{ record_date }}
+
+今日主治医师查房，患者目前{{ ctx.daily_status.symptoms_today or "症状变化待补充" }}。
+
+查体：{{ ctx.daily_status.physical_exam_today or ctx.exam.physical_exam or "待补充" }}
+
+生命体征及一般情况：{{ ctx.daily_status.vital_signs or "待补充" }}；饮食、睡眠、二便及出入量：{{ ctx.daily_status.intake_output or "待补充" }}。
+
+辅助检查提示：{{ lab_summary }}{% if lab_trend_summary %}{{ lab_trend_summary }}{% endif %}
+
+新出影像/培养结果：{{ ctx.daily_status.new_imaging or ctx.daily_status.culture_results or "暂无新结果或待补充" }}。
+
+治疗反应：{{ ctx.daily_status.treatment_response or "待补充" }}。
+
+主治医师指出：目前需重点关注患者当日表现、新出检查结果及治疗反应，结合患者基础疾病及异常指标动态调整治疗。
+
+{{ order_summary }}{% if formula_text %} 中医方面，{{ formula_text }}{% endif %}
+
+继续观察：继续观察患者症状、体征、饮食睡眠二便、出入量及相关检验指标变化，必要时复查并调整治疗方案。

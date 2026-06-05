@@ -1,0 +1,104 @@
+{
+  "_note": "Common oncology TCM syndromes for local template rendering.",
+  "syndromes": [
+    {
+      "name": "脾虚气滞证",
+      "symptoms": ["乏力", "纳差", "腹胀", "便溏", "嗳气"],
+      "tongue": ["舌淡", "苔薄白"],
+      "pulse": ["脉弦", "脉细"],
+      "mechanism": "脾胃受损，运化失司，气机不畅",
+      "treatment": "益气健脾、理气和中",
+      "formula_direction": "黄芪、党参、白术、茯苓、陈皮、半夏、甘草"
+    },
+    {
+      "name": "气血两虚证",
+      "symptoms": ["乏力", "面色少华", "头晕", "心悸"],
+      "tongue": ["舌淡"],
+      "pulse": ["脉细弱"],
+      "mechanism": "久病耗伤气血，气血生化不足",
+      "treatment": "益气养血",
+      "formula_direction": "八珍汤加减"
+    },
+    {
+      "name": "脾肾亏虚证",
+      "symptoms": ["乏力", "腰膝酸软", "纳差", "畏寒"],
+      "tongue": ["舌淡胖"],
+      "pulse": ["脉沉细"],
+      "mechanism": "脾肾两虚，运化及温煦失司",
+      "treatment": "健脾补肾",
+      "formula_direction": "脾肾双补方加减"
+    },
+    {
+      "name": "痰瘀互结证",
+      "symptoms": ["肿块", "刺痛", "胸闷", "痰多"],
+      "tongue": ["舌暗", "有瘀点"],
+      "pulse": ["脉涩"],
+      "mechanism": "痰浊内生，瘀血阻络，痰瘀互结",
+      "treatment": "化痰散结、活血化瘀",
+      "formula_direction": "化痰活血方加减"
+    },
+    {
+      "name": "湿热蕴结证",
+      "symptoms": ["发热", "口苦", "腹胀", "尿黄"],
+      "tongue": ["苔黄腻"],
+      "pulse": ["脉滑数"],
+      "mechanism": "湿热内蕴，气机不利",
+      "treatment": "清热利湿、解毒散结",
+      "formula_direction": "清热利湿方加减"
+    },
+    {
+      "name": "气滞血瘀证",
+      "symptoms": ["胀痛", "刺痛", "情志不舒"],
+      "tongue": ["舌暗"],
+      "pulse": ["脉弦涩"],
+      "mechanism": "气机郁滞，血行不畅，瘀阻脉络",
+      "treatment": "理气活血、化瘀止痛",
+      "formula_direction": "血府逐瘀汤加减"
+    },
+    {
+      "name": "肝郁脾虚证",
+      "symptoms": ["胁胀", "纳差", "腹胀", "便溏"],
+      "tongue": ["舌淡红"],
+      "pulse": ["脉弦细"],
+      "mechanism": "肝失疏泄，横逆犯脾，脾失健运",
+      "treatment": "疏肝健脾",
+      "formula_direction": "逍遥散加减"
+    },
+    {
+      "name": "阴虚内热证",
+      "symptoms": ["口干", "盗汗", "五心烦热"],
+      "tongue": ["舌红少苔"],
+      "pulse": ["脉细数"],
+      "mechanism": "久病伤阴，虚热内扰",
+      "treatment": "养阴清热",
+      "formula_direction": "沙参麦冬汤加减"
+    },
+    {
+      "name": "正虚毒结证",
+      "symptoms": ["乏力", "消瘦", "肿块", "疼痛"],
+      "tongue": ["舌暗"],
+      "pulse": ["脉细涩"],
+      "mechanism": "正气亏虚，癌毒内结，瘀毒阻滞",
+      "treatment": "扶正解毒、化瘀散结",
+      "formula_direction": "扶正解毒方加减"
+    },
+    {
+      "name": "脾胃虚弱证",
+      "symptoms": ["纳差", "乏力", "腹胀", "便溏"],
+      "tongue": ["舌淡"],
+      "pulse": ["脉细弱"],
+      "mechanism": "脾胃虚弱，受纳运化失司",
+      "treatment": "健脾和胃",
+      "formula_direction": "六君子汤加减"
+    },
+    {
+      "name": "气阴两虚证",
+      "symptoms": ["乏力", "口干", "盗汗", "气短"],
+      "tongue": ["舌红少津"],
+      "pulse": ["脉细数"],
+      "mechanism": "久病耗气伤阴，气阴两亏",
+      "treatment": "益气养阴",
+      "formula_direction": "生脉散合沙参麦冬汤加减"
+    }
+  ]
+}

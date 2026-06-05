@@ -1,0 +1,357 @@
+{
+  "_note": "Local lab aliases/reference hints for record writing. Code keeps uncertain lines for human confirmation.",
+  "items": [
+    {
+      "name": "癌胚抗原",
+      "aliases": ["CEA", "cea", "癌胚抗原", "癌胚抗原CEA"],
+      "low": 0,
+      "high": 5,
+      "unit": "ng/mL",
+      "group": "肿瘤标志物"
+    },
+    {
+      "name": "糖类抗原199",
+      "aliases": ["CA199", "CA19-9", "糖类抗原19-9"],
+      "low": 0,
+      "high": 37,
+      "unit": "U/mL",
+      "group": "肿瘤标志物"
+    },
+    {
+      "name": "甲胎蛋白",
+      "aliases": ["AFP", "甲胎蛋白"],
+      "low": 0,
+      "high": 20,
+      "unit": "ng/mL",
+      "group": "肿瘤标志物"
+    },
+    {
+      "name": "糖类抗原125",
+      "aliases": ["CA125", "糖类抗原125"],
+      "low": 0,
+      "high": 35,
+      "unit": "U/mL",
+      "group": "肿瘤标志物"
+    },
+    {
+      "name": "血糖",
+      "aliases": ["葡萄糖", "GLU", "血葡萄糖"],
+      "low": 3.9,
+      "high": 6.1,
+      "unit": "mmol/L",
+      "group": "血糖"
+    },
+    {
+      "name": "C反应蛋白",
+      "aliases": ["C-反应蛋白", "C反应蛋白", "CRP"],
+      "low": 0,
+      "high": 10,
+      "unit": "mg/L",
+      "group": "炎症指标"
+    },
+    {
+      "name": "血红蛋白",
+      "aliases": ["血红蛋白量", "血红蛋白含量", "HGB", "Hb"],
+      "low": 110,
+      "high": 160,
+      "unit": "g/L",
+      "group": "血常规"
+    },
+    {
+      "name": "白细胞计数",
+      "aliases": ["白细胞计数", "白细胞", "WBC"],
+      "low": 3.5,
+      "high": 9.5,
+      "unit": "×10^9/L",
+      "group": "血常规"
+    },
+    {
+      "name": "中性粒细胞绝对值",
+      "aliases": ["中性粒细胞绝对值", "中性粒细胞", "中性粒细胞数", "NEUT#", "NE#", "NEU#"],
+      "low": 1.8,
+      "high": 6.3,
+      "unit": "×10^9/L",
+      "group": "血常规"
+    },
+    {
+      "name": "血小板计数",
+      "aliases": ["血小板计数", "血小板", "PLT"],
+      "low": 125,
+      "high": 350,
+      "unit": "×10^9/L",
+      "group": "血常规"
+    },
+    {
+      "name": "红细胞比积",
+      "aliases": ["红细胞比积", "HCT", "血细胞比容"],
+      "low": 0.35,
+      "high": 0.5,
+      "unit": "L/L",
+      "group": "血常规"
+    },
+    {
+      "name": "平均红细胞体积",
+      "aliases": ["平均红细胞体积", "MCV"],
+      "low": 82,
+      "high": 100,
+      "unit": "fL",
+      "group": "血常规"
+    },
+    {
+      "name": "平均红细胞血红蛋白含量",
+      "aliases": ["平均红细胞血红蛋白含量", "MCH"],
+      "low": 27,
+      "high": 34,
+      "unit": "pg",
+      "group": "血常规"
+    },
+    {
+      "name": "平均红细胞血红蛋白浓度",
+      "aliases": ["平均红细胞血红蛋白浓度", "MCHC"],
+      "low": 316,
+      "high": 354,
+      "unit": "g/L",
+      "group": "血常规"
+    },
+    {
+      "name": "红细胞分布宽度CV",
+      "aliases": ["红细胞分布宽度CV", "RDW-CV"],
+      "low": 11,
+      "high": 16,
+      "unit": "%",
+      "group": "血常规"
+    },
+    {
+      "name": "红细胞分布宽度SD",
+      "aliases": ["红细胞分布宽度SD", "RDW-SD"],
+      "low": 37,
+      "high": 54,
+      "unit": "fL",
+      "group": "血常规"
+    },
+    {
+      "name": "肌酐",
+      "aliases": ["肌配酐", "肌肝", "血肌配酐"],
+      "low": 44,
+      "high": 106,
+      "unit": "μmol/L",
+      "group": "肾功能"
+    },
+    {
+      "name": "肾小球滤过率",
+      "aliases": ["肾小球滤过率", "eGFR", "估算肾小球滤过率"],
+      "low": 90,
+      "high": null,
+      "unit": "ml/min/1.73m2",
+      "group": "肾功能"
+    },
+    {
+      "name": "谷氨酰转肽酶",
+      "aliases": ["y-谷氨酰基转移酶", "γ-谷氨酰基转移酶", "GGT"],
+      "low": 10,
+      "high": 60,
+      "unit": "U/L",
+      "group": "肝功能"
+    },
+    {
+      "name": "天门冬氨酸氨基转移酶",
+      "aliases": ["天冬氨酸氨基转移酶", "天门冬氨酸氨基转移酶", "AST", "谷草转氨酶"],
+      "low": 0,
+      "high": 40,
+      "unit": "U/L",
+      "group": "肝功能"
+    },
+    {
+      "name": "丙氨酸氨基转移酶",
+      "aliases": ["丙氨酸氨基转移酶", "ALT", "谷丙转氨酶"],
+      "low": 0,
+      "high": 40,
+      "unit": "U/L",
+      "group": "肝功能"
+    },
+    {
+      "name": "总胆红素",
+      "aliases": ["总胆红素", "TBIL", "胆红素"],
+      "low": 5.1,
+      "high": 28,
+      "unit": "μmol/L",
+      "group": "肝功能"
+    },
+    {
+      "name": "直接胆红素",
+      "aliases": ["直接胆红素", "结合胆红素", "DBIL"],
+      "low": 0,
+      "high": 10,
+      "unit": "μmol/L",
+      "group": "肝功能"
+    },
+    {
+      "name": "间接胆红素",
+      "aliases": ["间接胆红素", "非结合胆红素", "IBIL"],
+      "low": 0,
+      "high": 18,
+      "unit": "μmol/L",
+      "group": "肝功能"
+    },
+    {
+      "name": "碱性磷酸酶",
+      "aliases": ["碱性磷酸酶", "ALP", "碱磷酶"],
+      "low": 40,
+      "high": 150,
+      "unit": "U/L",
+      "group": "肝功能"
+    },
+    {
+      "name": "淀粉酶",
+      "aliases": ["淀粉酶", "血淀粉酶", "AMY", "淀粉酶测定"],
+      "low": 28,
+      "high": 100,
+      "unit": "U/L",
+      "group": "胰腺相关"
+    },
+    {
+      "name": "脂肪酶",
+      "aliases": ["脂肪酶", "LIPA", "Lipase"],
+      "low": 13,
+      "high": 60,
+      "unit": "U/L",
+      "group": "胰腺相关"
+    },
+    {
+      "name": "尿淀粉酶",
+      "aliases": ["尿淀粉酶", "尿AMY", "尿液淀粉酶"],
+      "low": 0,
+      "high": 1200,
+      "unit": "U/L",
+      "group": "胰腺相关"
+    },
+    {
+      "name": "纤维蛋白原降解产物",
+      "aliases": ["纤维蛋白原降解产物", "纤维蛋白（原）降解产物", "FDP"],
+      "low": 0,
+      "high": 5,
+      "unit": "μg/mL",
+      "group": "凝血功能"
+    },
+    {
+      "name": "凝血酶时间",
+      "aliases": ["凝血酶时间", "TT"],
+      "low": 14,
+      "high": 21,
+      "unit": "s",
+      "group": "凝血功能"
+    },
+    {
+      "name": "抗凝血酶",
+      "aliases": ["抗凝血酶", "AT", "AT-III"],
+      "low": 80,
+      "high": 120,
+      "unit": "%",
+      "group": "凝血功能"
+    },
+    {
+      "name": "肌红蛋白",
+      "aliases": ["肌红蛋白", "MYO", "Mb"],
+      "low": 0,
+      "high": 70,
+      "unit": "ng/mL",
+      "group": "心肌标志物"
+    },
+    {
+      "name": "胆碱酯酶",
+      "aliases": ["胆碱酯酶", "CHE"],
+      "low": 4300,
+      "high": 12000,
+      "unit": "U/L",
+      "group": "肝功能"
+    },
+    {
+      "name": "尿白细胞酯酶",
+      "aliases": ["尿白细胞酯酶", "白细胞酯酶"],
+      "low": 0,
+      "high": 0,
+      "unit": "",
+      "group": "尿常规"
+    },
+    {
+      "name": "尿亚硝酸盐",
+      "aliases": ["尿亚硝酸盐", "亚硝酸盐"],
+      "low": 0,
+      "high": 0,
+      "unit": "",
+      "group": "尿常规"
+    },
+    {
+      "name": "尿蛋白",
+      "aliases": ["尿蛋白质", "尿蛋白", "PRO"],
+      "low": 0,
+      "high": 0,
+      "unit": "",
+      "group": "尿常规"
+    },
+    {
+      "name": "尿隐血",
+      "aliases": ["尿隐血", "隐血", "BLD"],
+      "low": 0,
+      "high": 0,
+      "unit": "",
+      "group": "尿常规"
+    },
+    {
+      "name": "尿红细胞",
+      "aliases": ["尿红细胞", "尿镜检红细胞", "尿沉渣红细胞"],
+      "low": 0,
+      "high": 3,
+      "unit": "/HP",
+      "group": "尿常规"
+    },
+    {
+      "name": "尿白细胞",
+      "aliases": ["尿白细胞", "尿沉渣白细胞"],
+      "low": 0,
+      "high": 5,
+      "unit": "/HP",
+      "group": "尿常规"
+    },
+    {
+      "name": "尿微量白蛋白",
+      "aliases": ["尿微量白蛋白", "尿白蛋白"],
+      "low": 0,
+      "high": 30,
+      "unit": "mg/L",
+      "group": "尿常规"
+    },
+    {
+      "name": "尿管型",
+      "aliases": ["尿管型", "管型"],
+      "low": 0,
+      "high": 0,
+      "unit": "",
+      "group": "尿常规"
+    },
+    {
+      "name": "尿结晶",
+      "aliases": ["尿结晶", "结晶"],
+      "low": 0,
+      "high": 0,
+      "unit": "",
+      "group": "尿常规"
+    },
+    {
+      "name": "尿粘液丝",
+      "aliases": ["尿粘液丝", "粘液丝", "粘丝"],
+      "low": 0,
+      "high": 0,
+      "unit": "",
+      "group": "尿常规"
+    },
+    {
+      "name": "B型利钠肽",
+      "aliases": ["B型钠尿肽", "B型利钠肽", "BNP", "脑钠肽"],
+      "low": 0,
+      "high": 100,
+      "unit": "pg/mL",
+      "group": "心肌标志物"
+    }
+  ]
+}

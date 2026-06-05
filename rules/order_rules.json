@@ -1,0 +1,95 @@
+{
+  "_note": "Only categories with matched keywords may be rendered into treatment summaries.",
+  "categories": [
+    {
+      "key": "anti_infection",
+      "label": "抗感染",
+      "phrase": "抗感染",
+      "keywords": ["头孢", "哌拉西林", "他唑巴坦", "美罗培南", "亚胺培南", "左氧", "莫西沙星", "阿奇霉素", "抗感染", "抗生素"]
+    },
+    {
+      "key": "stomach_protection",
+      "label": "护胃",
+      "phrase": "护胃",
+      "keywords": ["奥美拉唑", "泮托拉唑", "雷贝拉唑", "兰索拉唑", "雷尼替丁", "护胃", "抑酸"]
+    },
+    {
+      "key": "analgesia",
+      "label": "止痛",
+      "phrase": "止痛",
+      "keywords": ["吗啡", "羟考酮", "曲马多", "布洛芬", "塞来昔布", "吲哚美辛", "止痛", "镇痛", "芬太尼"]
+    },
+    {
+      "key": "antiemetic",
+      "label": "止吐",
+      "phrase": "止吐",
+      "keywords": ["昂丹司琼", "托烷司琼", "甲氧氯普胺", "胃复安", "止吐"]
+    },
+    {
+      "key": "nutrition",
+      "label": "营养支持",
+      "phrase": "营养支持",
+      "keywords": ["白蛋白", "脂肪乳", "氨基酸", "多种维生素", "醋酸甲地孕酮", "肠内营养", "肠外营养", "营养支持", "葡萄糖注射液"]
+    },
+    {
+      "key": "electrolyte",
+      "label": "纠正电解质紊乱",
+      "phrase": "纠正电解质紊乱",
+      "keywords": ["氯化钾", "补钾", "补钠", "氯化钠", "电解质", "硫酸镁", "葡萄糖酸钙"]
+    },
+    {
+      "key": "anticoagulation",
+      "label": "抗凝",
+      "phrase": "抗凝",
+      "keywords": ["低分子肝素", "依诺肝素", "利伐沙班", "华法林", "抗凝"]
+    },
+    {
+      "key": "tcm_decoction",
+      "label": "中医辨证治疗",
+      "phrase": "中医辨证治疗",
+      "keywords": ["中药", "汤剂", "中药汤剂", "中成药", "颗粒", "辨证", "康艾", "消癌平", "通关藤", "清开灵", "归脾合剂", "大蒜素"]
+    },
+    {
+      "key": "tcm_technique",
+      "label": "中医适宜技术",
+      "phrase": "中医适宜技术",
+      "keywords": ["针灸", "艾灸", "穴位贴敷", "耳穴", "中药封包", "拔罐"]
+    },
+    {
+      "key": "expectorant",
+      "label": "化痰祛痰",
+      "phrase": "化痰祛痰",
+      "keywords": ["氨溴索", "羧甲司坦", "化痰", "祛痰"]
+    },
+    {
+      "key": "diuresis_dehydration",
+      "label": "脱水利尿",
+      "phrase": "脱水利尿",
+      "keywords": ["甘露醇", "甘油果糖", "呋塞米", "托拉塞米", "利尿", "脱水"]
+    },
+    {
+      "key": "respiratory_support",
+      "label": "平喘改善呼吸道症状",
+      "phrase": "平喘改善呼吸道症状",
+      "keywords": ["二羟丙茶碱", "尼可刹米", "洛贝林", "吸氧"]
+    },
+    {
+      "key": "circulation_support",
+      "label": "循环支持",
+      "phrase": "循环支持",
+      "keywords": ["多巴胺", "间羟胺", "升压", "循环支持"]
+    },
+    {
+      "key": "hemostasis",
+      "label": "止血及凝血功能支持",
+      "phrase": "止血及凝血功能支持",
+      "keywords": ["维生素K1", "止血", "凝血"]
+    },
+    {
+      "key": "glucocorticoid",
+      "label": "糖皮质激素抗炎减轻水肿",
+      "phrase": "糖皮质激素抗炎减轻水肿",
+      "keywords": ["地塞米松", "甲泼尼龙", "激素"]
+    }
+  ]
+}
